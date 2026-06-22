@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>InAmigos Foundation – Serving Humanity</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;900&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- ========== NAVBAR ========== -->
+  <nav class="navbar" id="navbar" role="navigation" aria-label="Main navigation">
+    <div class="nav-inner">
+      <a href="#home" class="logo" aria-label="InAmigos Foundation Home">
+        <div class="logo-mark">
+          <span class="logo-heart"><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgL6AQeUOe76fl1u15r6pr976JcpU-_ptS5CUzR-OrJTj1etrVbYo_cmPnxyW5V1MeWP7MfdFO0mg65aFXxWwi4d18M3_jgdJrfETrJdx3OJPboPC79DeCdsw6ux08jMrvnSo_wMeFAgwnC_GOPymp3Pz3PE4QP-RSc76rf0Yu03GR-rQt6PRvgrXVILx4/s195/inamigos.jpg" alt="InAmigos Foundation" style="height: 50px; width: 50px; border-radius: 50%;"></span>
+          
+        </div>
+        <div class="logo-text">
+          <span class="logo-name">InAmigos</span>
+          <span class="logo-sub">Foundation</span>
+        </div>
+      </a>
+
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav-menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav-menu" id="nav-menu" role="list">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#blogs" class="nav-link">Blogs</a></li>
+        <li><a href="#donate" class="nav-link">Donate</a></li>
+        <li><a href="#projects" class="nav-link">Works</a></li>
+        <li><a href="#about" class="nav-link">About Us</a></li>
+        <li><a href="#donate" class="nav-cta">Donate Now</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ========== HERO SLIDER ========== -->
+  <section class="hero" id="home" aria-label="Hero banner">
+    <div class="slider" id="slider" role="region" aria-label="Image slideshow" aria-live="polite">
+
+      <div class="slide active" aria-hidden="false">
+        <div class="slide-bg" style="background-image: url('https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=1600&q=80');"></div>
+        <div class="slide-overlay"></div>
+        <div class="slide-content">
+          <span class="slide-eyebrow">Spreading </span>
+          <h1 class="slide-title">InAmigos<br><em>Foundation</em></h1>
+          <p class="slide-tagline">Nourishing lives, nurturing futures — one act of kindness at a time.</p>
+          <div class="slide-actions">
+            <a href="#donate" class="btn-primary">Donate Now</a>
+            <a href="#about" class="btn-ghost">Learn More</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="slide" aria-hidden="true">
+        <div class="slide-bg" style="background-image: url('https://images.unsplash.com/photo-1532629345422-7515f3d16bb6?w=1600&q=80');"></div>
+        <div class="slide-overlay"></div>
+        <div class="slide-content">
+          <span class="slide-eyebrow">Tree Plantation Drives</span>
+          <h1 class="slide-title">Healing<br><em>the Earth</em></h1>
+          <p class="slide-tagline">10,000+ trees planted — because every leaf matters.</p>
+          <div class="slide-actions">
+            <a href="#donate" class="btn-primary">Donate Now</a>
+            <a href="#projects" class="btn-ghost">Our Projects</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="slide" aria-hidden="true">
+        <div class="slide-bg" style="background-image: url('https://images.unsplash.com/photo-1509099836639-18ba1795216d?w=1600&q=80');"></div>
+        <div class="slide-overlay"></div>
+        <div class="slide-content">
+          <span class="slide-eyebrow">Education For All</span>
+          <h1 class="slide-title">Building<br><em>Bright Minds</em></h1>
+          <p class="slide-tagline">Balpathshala — free education for underprivileged children .</p>
+          <div class="slide-actions">
+            <a href="#donate" class="btn-primary">Donate Now</a>
+            <a href="#projects" class="btn-ghost">Our Projects</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="slide" aria-hidden="true">
+        <div class="slide-bg" style="background-image: url('https://images.unsplash.com/photo-1469571486292-0ba58a3f068b?w=1600&q=80');"></div>
+        <div class="slide-overlay"></div>
+        <div class="slide-content">
+          <span class="slide-eyebrow">COVID-19 Relief</span>
+          <h1 class="slide-title">Standing By<br><em>Our People</em></h1>
+          <p class="slide-tagline">Relief kits, oxygen support, and food for thousands during the pandemic.</p>
+          <div class="slide-actions">
+            <a href="#donate" class="btn-primary">Donate Now</a>
+            <a href="#about" class="btn-ghost">Our Story</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Controls -->
+      <button class="slider-btn slider-prev" id="sliderPrev" aria-label="Previous slide">&#8592;</button>
+      <button class="slider-btn slider-next" id="sliderNext" aria-label="Next slide">&#8594;</button>
+    </div>
+
+    <div class="slider-dots" role="tablist" aria-label="Slide indicators">
+      <button class="dot active" data-index="0" role="tab" aria-selected="true" aria-label="Slide 1"></button>
+      <button class="dot" data-index="1" role="tab" aria-selected="false" aria-label="Slide 2"></button>
+      <button class="dot" data-index="2" role="tab" aria-selected="false" aria-label="Slide 3"></button>
+      <button class="dot" data-index="3" role="tab" aria-selected="false" aria-label="Slide 4"></button>
+    </div>
+  </section>
+
+  <!-- ========== WHAT WE DO ========== -->
+  <section class="services" id="services" aria-label="What we do">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">Our Mission</span>
+        <h2 class="section-title">What We Do</h2>
+        <p class="section-desc">Three pillars that define our work in communities .</p>
+      </div>
+      <div class="services-grid">
+        <article class="service-card" tabindex="0">
+          <div class="service-icon-wrap">
+            <span class="service-icon" aria-hidden="true">🍲</span>
+          </div>
+          <h3 class="service-title">Food Distribution</h3>
+          <p class="service-desc">Providing hot, nutritious meals to over 500 families weekly through our community kitchens and outreach drives in underserved neighborhoods.</p>
+          <a href="#projects" class="service-link">Learn more →</a>
+        </article>
+
+        <article class="service-card" tabindex="0">
+          <div class="service-icon-wrap">
+            <span class="service-icon" aria-hidden="true">🧹</span>
+          </div>
+          <h3 class="service-title">Cleanliness Drives</h3>
+          <p class="service-desc">Mobilizing youth volunteers for monthly city-wide sanitation campaigns — from rivers to rural roads — building a culture of community ownership.</p>
+          <a href="#projects" class="service-link">Learn more →</a>
+        </article>
+
+        <article class="service-card" tabindex="0">
+          <div class="service-icon-wrap">
+            <span class="service-icon" aria-hidden="true">❤️</span>
+          </div>
+          <h3 class="service-title">Charity Drives</h3>
+          <p class="service-desc">Organizing festive donation campaigns — clothes, books, medical supplies — connecting generous donors directly with families who need them most.</p>
+          <a href="#projects" class="service-link">Learn more →</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== BLOGS ========== -->
+  <section class="blogs" id="blogs" aria-label="Latest blogs">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">Stories & Updates</span>
+        <h2 class="section-title">Latest Blogs</h2>
+        <p class="section-desc">Real stories from the ground — because change deserves to be told.</p>
+      </div>
+      <div class="blogs-grid">
+
+        <article class="blog-card" tabindex="0">
+          <div class="blog-img-wrap">
+            <img src="https://images.unsplash.com/photo-1617450365226-9bf28c04e130?w=600&q=80" alt="Volunteers distributing food in Jamshedpur" loading="lazy" />
+            <span class="blog-tag">Food Drive</span>
+          </div>
+          <div class="blog-body">
+            <time class="blog-date" datetime="2026-05-10">May 10, 2026</time>
+            <h3 class="blog-title">500 Families Fed in Bhilashpur's Largest Community Kitchen Drive</h3>
+            <p class="blog-excerpt">This summer, our volunteers ran a 3-day continuous food distribution camp, reaching families in Bagbera, Golmuri, and Adityapur for the very first time.</p>
+            <a href="#" class="btn-read-more" aria-label="Read more about community kitchen drive">Read More →</a>
+          </div>
+        </article>
+
+        <article class="blog-card" tabindex="0">
+          <div class="blog-img-wrap">
+            <img src="https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?w=600&q=80" alt="Children planting trees" loading="lazy" />
+            <span class="blog-tag">Prakriti</span>
+          </div>
+          <div class="blog-body">
+            <time class="blog-date" datetime="2026-04-22">Apr 22, 2026</time>
+            <h3 class="blog-title">Earth Day 2026: 2,000 Saplings, One City, Hundreds of Young Hands</h3>
+            <p class="blog-excerpt">On World Earth Day, Prakriti project volunteers and school students planted 2,000 native saplings across Jubilee Park and Dimna Lake surroundings.</p>
+            <a href="#" class="btn-read-more" aria-label="Read more about Earth Day plantation">Read More →</a>
+          </div>
+        </article>
+
+        <article class="blog-card" tabindex="0">
+          <div class="blog-img-wrap">
+            <img src="https://images.unsplash.com/photo-1497633762265-9d179a990aa6?w=600&q=80" alt="Children studying at Balpathshala" loading="lazy" />
+            <span class="blog-tag">Balpathshala</span>
+          </div>
+          <div class="blog-body">
+            <time class="blog-date" datetime="2026-03-15">Mar 15, 2026</time>
+            <h3 class="blog-title">Meet Priya — From Street to Classroom, a Balpathshala Success Story</h3>
+            <p class="blog-excerpt">Seven-year-old Priya now reads three languages. Six months ago, she had never held a pencil. Balpathshala's free learning program continues to change lives.</p>
+            <a href="#" class="btn-read-more" aria-label="Read more about Balpathshala success story">Read More →</a>
+          </div>
+        </article>
+
+        <article class="blog-card" tabindex="0">
+          <div class="blog-img-wrap">
+            <img src="https://images.unsplash.com/photo-1559027615-cd4628902d4a?w=600&q=80" alt="COVID relief volunteers distributing kits" loading="lazy" />
+            <span class="blog-tag">Relief</span>
+          </div>
+          <div class="blog-body">
+            <time class="blog-date" datetime="2026-02-08">Feb 8, 2026</time>
+            <h3 class="blog-title">Looking Back: How InAmigos Served 4,000 Families During COVID-19</h3>
+            <p class="blog-excerpt">A reflective piece on our most intense chapter — the 90-day relief operation that distributed oxygen concentrators, food kits, and medicines .</p>
+            <a href="#" class="btn-read-more" aria-label="Read more about COVID relief work">Read More →</a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== DONATE & STATS ========== -->
+  <section class="donate-stats" id="donate" aria-label="Donation and statistics">
+    <div class="container">
+      <div class="donate-layout">
+
+        <div class="donate-left">
+          <span class="section-eyebrow light">Make a Difference</span>
+          <h2 class="donate-heading">Your kindness feeds<br>real hunger.</h2>
+          <p class="donate-desc">Every rupee goes directly to our on-ground programs. No middlemen, no overhead bloat — just help, delivered.</p>
+          <a href="#contact" class="btn-donate-big" aria-label="Donate to InAmigos Foundation">
+            <span class="donate-icon" aria-hidden="true">♥</span> Donate Now
+          </a>
+          <div class="social-row" aria-label="Social media links">
+            <a href="#" class="social-btn" aria-label="Follow us on Facebook"><i class="fab fa-facebook-f" aria-hidden="true"></i></a>
+            <a href="#" class="social-btn" aria-label="Follow us on Instagram"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+            <a href="#" class="social-btn" aria-label="Follow us on X (Twitter)"><i class="fab fa-x-twitter" aria-hidden="true"></i></a>
+            <a href="#" class="social-btn" aria-label="Follow us on LinkedIn"><i class="fab fa-linkedin-in" aria-hidden="true"></i></a>
+          </div>
+        </div>
+
+        <div class="stats-right">
+          <div class="stat-card" data-target="850" data-suffix="+">
+            <span class="stat-number" aria-live="polite">0</span>
+            <span class="stat-label">Volunteers</span>
+            <p class="stat-sub">Youth changemakers </p>
+          </div>
+          <div class="stat-card" data-target="12000" data-suffix="+">
+            <span class="stat-number" aria-live="polite">0</span>
+            <span class="stat-label">Beneficiaries</span>
+            <p class="stat-sub">Lives touched since 2018</p>
+          </div>
+          <div class="stat-card" data-target="38" data-suffix="L+">
+            <span class="stat-number" aria-live="polite">0</span>
+            <span class="stat-label">Funds Raised</span>
+            <p class="stat-sub">₹38 Lakh+ mobilized in 2025</p>
+          </div>
+          <div class="stat-card" data-target="4" data-suffix=" Programs">
+            <span class="stat-number" aria-live="polite">0</span>
+            <span class="stat-label">Active Projects</span>
+            <p class="stat-sub">Running simultaneously on the ground</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PROJECTS ========== -->
+  <section class="projects" id="projects" aria-label="Our projects">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">On the Ground</span>
+        <h2 class="section-title">Our Projects</h2>
+        <p class="section-desc">Four flagship programs driving sustainable change in communities </p>
+      </div>
+      <div class="projects-grid">
+
+        <article class="project-card" tabindex="0">
+          <div class="project-img-circle">
+            <span class="project-emoji" aria-hidden="true">🌿</span>
+          </div>
+          <h3 class="project-name">Prakriti</h3>
+          <p class="project-desc">An ecological restoration initiative — planting trees, cleaning rivers, and educating communities on environmental stewardship across 12 localities.</p>
+          <a href="#" class="btn-learn-more" aria-label="Learn more about Prakriti project">Learn More →</a>
+        </article>
+
+        <article class="project-card" tabindex="0">
+          <div class="project-img-circle">
+            <span class="project-emoji" aria-hidden="true">🤝</span>
+          </div>
+          <h3 class="project-name">Seva</h3>
+          <p class="project-desc">A community welfare program delivering food, medical aid, and emotional support to elderly, disabled, and homeless individuals every week.</p>
+          <a href="#" class="btn-learn-more" aria-label="Learn more about Seva project">Learn More →</a>
+        </article>
+
+        <article class="project-card" tabindex="0">
+          <div class="project-img-circle">
+            <span class="project-emoji" aria-hidden="true">🦅</span>
+          </div>
+          <h3 class="project-name">Udaan</h3>
+          <p class="project-desc">Empowering underprivileged youth with skill development training, career guidance, and scholarship linkages to help them take flight.</p>
+          <a href="#" class="btn-learn-more" aria-label="Learn more about Udaan project">Learn More →</a>
+        </article>
+
+        <article class="project-card" tabindex="0">
+          <div class="project-img-circle">
+            <span class="project-emoji" aria-hidden="true">📚</span>
+          </div>
+          <h3 class="project-name">Balpathshala</h3>
+          <p class="project-desc">Free open-air classrooms for children who've never attended formal school — teaching literacy, numeracy, and life skills in a safe, joyful space.</p>
+          <a href="#" class="btn-learn-more" aria-label="Learn more about Balpathshala project">Learn More →</a>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== ABOUT US ========== -->
+  <section class="about" id="about" aria-label="About InAmigos Foundation">
+    <div class="container">
+      <div class="about-layout">
+
+        <div class="about-visual" aria-hidden="true">
+          <div class="about-img-main">
+            <img src="https://images.unsplash.com/photo-1593113598332-cd288d649433?w=700&q=80" alt="InAmigos volunteers working together" loading="lazy" />
+          </div>
+          <div class="about-badge">
+            <span class="badge-year">2018</span>
+            <span class="badge-text">Year<br>Founded</span>
+          </div>
+          <div class="about-img-secondary">
+            <img src="https://images.unsplash.com/photo-1491438590914-bc09fcaaf77a?w=400&q=80" alt="Community outreach by InAmigos" loading="lazy" />
+          </div>
+        </div>
+
+        <div class="about-content">
+          <span class="section-eyebrow">Who We Are</span>
+          <h2 class="section-title left">About<br>InAmigos Foundation</h2>
+
+          <p class="about-para">Founded in 2018 in Bhilashpur, Chattisgarh, <strong>InAmigos Foundation</strong> is a youth-led non-profit driven by the belief that ordinary people can create extraordinary change. "InAmigos" — meaning <em>Friends Indeed</em> — reflects our core identity: a community of friends who show up for those who need it most.</p>
+
+          <div class="about-highlights">
+            <div class="highlight-item">
+              <span class="highlight-icon" aria-hidden="true">❤️</span>
+              <div>
+                <strong>Charity Drives</strong>
+                <p>Bi-monthly donation campaigns collecting clothes, books, and essentials for families in need across the city.</p>
+              </div>
+            </div>
+            <div class="highlight-item">
+              <span class="highlight-icon" aria-hidden="true">🌳</span>
+              <div>
+                <strong>Tree Plantation</strong>
+                <p>10,000+ native trees planted since 2019 as part of Project Prakriti — healing ecosystems one sapling at a time.</p>
+              </div>
+            </div>
+            <div class="highlight-item">
+              <span class="highlight-icon" aria-hidden="true">🩺</span>
+              <div>
+                <strong>COVID-19 Relief</strong>
+                <p>Mobilized 200+ volunteers to distribute 4,000+ relief kits, oxygen concentrators, and daily meals during the pandemic.</p>
+              </div>
+            </div>
+          </div>
+
+          <blockquote class="mission-block">
+            <p><strong>Our Mission:</strong> To uplift marginalized communities through service, education, and environmental action — creating a more equitable.</p>
+            <p><strong>Our Vision:</strong> A society where no child goes hungry, no elder is forgotten, and every young person has the opportunity to soar.</p>
+          </blockquote>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer" role="contentinfo">
+    <div class="footer-top">
+      <div class="container footer-grid">
+
+        <div class="footer-brand">
+          <div class="logo" aria-label="InAmigos Foundation">
+            <div class="logo-mark">
+              <span class="logo-heart">♥</span>
+              <span class="logo-leaf">🌿</span>
+            </div>
+            <div class="logo-text">
+              <span class="logo-name">InAmigos</span>
+              <span class="logo-sub">Foundation</span>
+            </div>
+          </div>
+          <p class="footer-desc">A youth-led non-profit serving underprivileged communities across Chattisgarh with food, education, and environmental action since 2018.</p>
+          <div class="social-row" aria-label="Social media">
+            <a href="#" class="social-btn" aria-label="Facebook"><i class="fab fa-facebook-f" aria-hidden="true"></i></a>
+            <a href="#" class="social-btn" aria-label="Instagram"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+            <a href="#" class="social-btn" aria-label="X (Twitter)"><i class="fab fa-x-twitter" aria-hidden="true"></i></a>
+            <a href="#" class="social-btn" aria-label="LinkedIn"><i class="fab fa-linkedin-in" aria-hidden="true"></i></a>
+          </div>
+        </div>
+
+        <nav class="footer-nav" aria-label="Quick links">
+          <h4 class="footer-heading">Quick Links</h4>
+          <ul role="list">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#blogs">Blogs</a></li>
+            <li><a href="#donate">Donate</a></li>
+            <li><a href="#projects">Our Works</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+
+        <nav class="footer-nav" aria-label="Projects links">
+          <h4 class="footer-heading">Our Projects</h4>
+          <ul role="list">
+            <li><a href="#projects">🌿 Prakriti</a></li>
+            <li><a href="#projects">🤝 Seva</a></li>
+            <li><a href="#projects">🦅 Udaan</a></li>
+            <li><a href="#projects">📚 Balpathshala</a></li>
+          </ul>
+        </nav>
+
+        <div class="footer-contact">
+          <h4 class="footer-heading">Get In Touch</h4>
+          <p><i class="fas fa-map-marker-alt" aria-hidden="true"></i>bhilashpur, chattisgarh</p>
+          <p><i class="fas fa-envelope" aria-hidden="true"></i> <a href="mailto:hello@inamigosfoundation.org">hello@inamigosfoundation.org</a></p>
+          <p><i class="fas fa-phone-alt" aria-hidden="true"></i> <a href="tel:+919876543210">+91 98765 43210</a></p>
+          <a href="#donate" class="footer-donate-btn">Donate Now ♥</a>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container">
+        <p>© 2026 InAmigos Foundation. All rights reserved. Made with ♥ in Bhilashpur, Chattisgarh.</p>
+        <div class="footer-legal">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Use</a>
+          <a href="#">80G Certificate</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
